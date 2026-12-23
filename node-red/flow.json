@@ -1,0 +1,403 @@
+[
+    {
+        "id": "1a7ee8baed3c42a5",
+        "type": "tab",
+        "label": "流程1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "657bdf5dd813c8ca",
+        "type": "mqtt in",
+        "z": "1a7ee8baed3c42a5",
+        "name": "",
+        "topic": "D1515389/aita/esp32/curtain/light",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "a60e159ec39e0e02",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 330,
+        "y": 280,
+        "wires": [
+            [
+                "975ebbcfa9b6796d",
+                "a6e555fc0e28e0a9"
+            ]
+        ]
+    },
+    {
+        "id": "975ebbcfa9b6796d",
+        "type": "debug",
+        "z": "1a7ee8baed3c42a5",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 720,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "a6e555fc0e28e0a9",
+        "type": "ui-gauge",
+        "z": "1a7ee8baed3c42a5",
+        "name": "",
+        "group": "363b7593942778a0",
+        "order": 4,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "窗邊亮度",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "光敏數值",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "2400",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "4095",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 720,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ae115aca70bf1971",
+        "type": "mqtt in",
+        "z": "1a7ee8baed3c42a5",
+        "name": "",
+        "topic": "D1515389/aita/esp32/curtain/distance",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "a60e159ec39e0e02",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 350,
+        "y": 140,
+        "wires": [
+            [
+                "f39ad871e4432afe",
+                "0f90202b742c2f7a"
+            ]
+        ]
+    },
+    {
+        "id": "f39ad871e4432afe",
+        "type": "debug",
+        "z": "1a7ee8baed3c42a5",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 720,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "0f90202b742c2f7a",
+        "type": "ui-gauge",
+        "z": "1a7ee8baed3c42a5",
+        "name": "",
+        "group": "363b7593942778a0",
+        "order": 3,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "窗簾距離",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "公分",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "2400",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "100",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 720,
+        "y": 200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "47e13b4b41eed0fe",
+        "type": "mqtt in",
+        "z": "1a7ee8baed3c42a5",
+        "name": "",
+        "topic": "D1515389/aita/esp32/curtain/status",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "a60e159ec39e0e02",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 340,
+        "y": 440,
+        "wires": [
+            [
+                "82c18840c6030b79"
+            ]
+        ]
+    },
+    {
+        "id": "96a0f3692a985b91",
+        "type": "ui-text",
+        "z": "1a7ee8baed3c42a5",
+        "group": "363b7593942778a0",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "窗簾提醒狀態",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "msg.payload",
+        "valueType": "msg",
+        "x": 980,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "82c18840c6030b79",
+        "type": "function",
+        "z": "1a7ee8baed3c42a5",
+        "name": "function 1",
+        "func": "const status = String(msg.payload).trim(); // 讀取 ESP32 傳來的狀態文字\n\nconst displayText = { // 把原本的狀態對應到 Dashboard 要顯示的文字\n    \"請拉開窗簾\": \"亮度：足夠｜窗簾：未開｜請開窗簾\", // 夠亮且窗簾關著\n    \"窗簾已拉開\": \"亮度：足夠｜窗簾：已開｜可利用自然光\", // 夠亮且窗簾已開\n    \"窗邊太暗\": \"亮度：不足\", // 目前的太暗訊息沒有附窗簾開關\n    \"無回波，無法判斷窗簾\": \"亮度：足夠｜窗簾：無法判斷\", // 距離感測器沒有量到有效距離\n}; // 完成文字對照表\n\nmsg.payload = displayText[status] ?? status; // 找不到對應時，保留 ESP32 傳來的原文\nreturn msg; // 把文字送給 ui-text",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 700,
+        "y": 440,
+        "wires": [
+            [
+                "96a0f3692a985b91"
+            ]
+        ]
+    },
+    {
+        "id": "a60e159ec39e0e02",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "mqtt.clearsky.idv.tw",
+        "port": "1883",
+        "tls": "ae80ba3cb821cb57",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "363b7593942778a0",
+        "type": "ui-group",
+        "name": "光線監測與靜音控制",
+        "page": "6e46116aa02f6443",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "ae80ba3cb821cb57",
+        "type": "tls-config",
+        "name": "",
+        "certType": "files",
+        "cert": "",
+        "key": "",
+        "p12": "",
+        "p12name": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "",
+        "servername": "",
+        "verifyservercert": true,
+        "alpnprotocol": "",
+        "certEnv": "",
+        "keyEnv": "",
+        "caEnv": ""
+    },
+    {
+        "id": "6e46116aa02f6443",
+        "type": "ui-page",
+        "name": "宿舍自然採光提醒",
+        "ui": "22a3200d2c70ca53",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "c4ce9fdf4e965136",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "untabbedGroups": "tabs",
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "22a3200d2c70ca53",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false,
+        "allowDebugView": true
+    },
+    {
+        "id": "c4ce9fdf4e965136",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#fcfcfd",
+            "primary": "#0d74ce",
+            "bgPage": "#f9f9fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#d9d9e0"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "211b41d4e52fecbc",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "@flowfuse/node-red-dashboard": "1.41.0"
+        }
+    }
+]
