@@ -1,0 +1,5 @@
+[project]
+name = "curtain-auto"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["paho-mqtt==2.1.0"]
